@@ -1,5 +1,5 @@
 ## Getting Started
-- [[Overview]]
+- [[Home]]
 
 ## Research
 - CLIP Scoring
