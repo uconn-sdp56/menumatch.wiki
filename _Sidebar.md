@@ -1,6 +1,7 @@
 [[Home]]
 
-[[Research]]
+## Research
+- CLIP Scoring
 
 [[HuskyEats]]
  - [[API]]
