@@ -1,4 +1,4 @@
-[[Home]]
+## Getting Started
 
 ## Research
 - CLIP Scoring
