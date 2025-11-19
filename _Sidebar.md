@@ -2,7 +2,7 @@
 - [[Home]]
 
 ## Research
-- CLIP Scoring
+- [[CLIP Scoring]]
 - LLM Classification
 - LLM Portion Estimation
 
