@@ -2,7 +2,7 @@
 - [[Home]]
 
 ## Research - Models
-- Basics
+- Basics (jk)
 - [[CLIP Scoring]] (jk)
 - LLM Classification
 - LLM Portion Estimation
@@ -11,7 +11,7 @@
 - MiDas - Monocular Depth
 
 ## Research - Pipelines
-- Basics - Testing
+- Basics - Testing (jk)
 - v0 - CLIP + LLMs
 
 
