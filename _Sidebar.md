@@ -16,8 +16,8 @@
 
 
 ## HuskyEats API
-- High Level Design
-- API Docs
+- High Level Design (am)
+- API Docs (am)
 
 ## MenuMatch API
 - High Level Design
