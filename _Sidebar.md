@@ -1,10 +1,19 @@
 ## Getting Started
 - [[Home]]
 
-## Research
-- [[CLIP Scoring]]
+## Research - Models
+- Basics
+- [[CLIP Scoring]] (jk)
 - LLM Classification
 - LLM Portion Estimation
+- SAM - Segmentation
+- OpenCV - Plate Detection
+- MiDas - Monocular Depth
+
+## Research - Pipelines
+- Basics - Testing
+- v0 - CLIP + LLMs
+
 
 ## HuskyEats API
 - High Level Design
@@ -20,4 +29,4 @@
 - Meal Recommendations
 
 ## Extras
-- MenuMatch Labeler
+- MenuMatch Labeler (jk)
