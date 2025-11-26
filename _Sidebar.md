@@ -12,7 +12,8 @@
 
 ## Research - Pipelines
 - Basics - Testing (jk)
-- v0 - CLIP + LLMs
+- v0 - LLMs
+- v1 - LLMs + Volume Estimation
 
 
 ## HuskyEats API
