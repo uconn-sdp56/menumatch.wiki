@@ -1,5 +1,6 @@
 ## Getting Started
 - [[Home]]
+- Testing New Models
 
 ## Research - Models
 - Basics (jk)
@@ -12,9 +13,6 @@
 
 ## Research - Pipelines
 - Basics - Testing (jk)
-- v0 - LLMs
-- v1 - LLMs + Volume Estimation
-
 
 ## HuskyEats API
 - High Level Design (am)
@@ -22,6 +20,8 @@
 
 ## MenuMatch API
 - High Level Design
+- v0 - LLMs
+- v1 - LLMs + Volume Estimation
 
 ## User Experience
 - MenuMatch
