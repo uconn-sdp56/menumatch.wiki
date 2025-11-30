@@ -2,7 +2,7 @@
 - [[Home]]
 - Testing New Models
 
-## Research - Models
+## Research - Methodology
 - Basics (jk)
 - [[CLIP Scoring]] (jk)
 - LLM Classification
@@ -10,9 +10,6 @@
 - SAM - Segmentation
 - OpenCV - Plate Detection
 - MiDas - Monocular Depth
-
-## Research - Pipelines
-- Basics - Testing (jk)
 
 ## HuskyEats API
 - High Level Design (am)
