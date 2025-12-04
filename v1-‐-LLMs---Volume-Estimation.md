@@ -1,3 +1,0 @@
-<img width="1431" height="138" alt="image" src="https://github.com/user-attachments/assets/c733309d-787e-4d31-8167-ea6fa382893e" />
-
-Write about this pipeline, work in progress...
