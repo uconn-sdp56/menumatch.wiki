@@ -17,7 +17,7 @@
 ## MenuMatch Pipeline
 - High Level Design (jk)
 - v0 - LLMs
-- v1 - LLMs + Volume Estimation
+- [[v1 - LLMs + Volume Estimation]]
 
 ## User Experience
 - MenuMatch
