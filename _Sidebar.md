@@ -6,7 +6,7 @@
 - [[CLIP Scoring]]
 - LLM Classification
 - LLM Portion Estimation
-- SAM - Segmentation
+- [[SAM - Segmentation|Segment Anything Model]]
 - OpenCV - Plate Detection
 - MiDas - Monocular Depth
 
