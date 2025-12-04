@@ -1,6 +1,6 @@
 ## Getting Started
 - [[Home]]
-- Testing New Models (jk)
+- [[Testing New Models]] (jk)
 
 ## Research - Methodology
 - [[CLIP Scoring]]
