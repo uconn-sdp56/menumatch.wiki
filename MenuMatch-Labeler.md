@@ -5,7 +5,9 @@ One of the core challenges in this MenuMatch project is the lack of training and
 
 At a high level, this application uses React and Typescript in the frontend hosted on GitHub pages, and utilizes a cloud native AWS serverless architecture in the backend, primarily using AWS Lambda, API Gateway, S3, and DynamoDB. The below sections will explain why and how we did that.
 
-<img width="1443" height="700" alt="image" src="https://github.com/user-attachments/assets/9fb1f065-1df2-4500-996c-2c959a30bb1e" />
+<p align="center">
+  <img height="400" alt="image" src="https://github.com/user-attachments/assets/9fb1f065-1df2-4500-996c-2c959a30bb1e" />
+</p>
 
 
 ### 2.1 - Design Goals and Constraints
