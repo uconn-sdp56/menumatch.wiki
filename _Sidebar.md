@@ -6,7 +6,7 @@
 - [[CLIP Scoring]] (jk - 600-1000 - WIP)
 - [[LLM Classification]] (?? - 300-500)
 - [[LLM Portion Estimation]] (?? - 300-500)
-- [[SAM - Segmentation|Segment Anything Model]] (?? - 600-1000)
+- [[SAM - Segmentation|Segment Anything Model]] (am - 600-1000)
 - [[OpenCV - Plate Detection|OpenCV]] (?? - 600-1000)
 - [[DPT - Monocular Depth| Dense Prediction Transformer]] (?? - 600-1000)
 - [[Dual Image Depth Estimation]] (ht - 600-1000)
