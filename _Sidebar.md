@@ -1,6 +1,5 @@
 ## Getting Started
 - [[Home]]
-- [[Testing New Models]] (jk - 300 - WIP)
 
 ## Research - Methodology
 - [[CLIP Scoring]] (jk - 600-1000 - WIP)
@@ -17,6 +16,7 @@
 
 ## MenuMatch Pipeline
 - [[High Level Design|High Level Model Pipeline]] (yl - 600-1000)
+- [[Testing New Models]] (jk - 300 - WIP)
 - [[v0 - LLMs|LLM Pipeline]] (?? - 600-1000)
 - [[v1 - LLMs + Volume Estimation|Volume Estimation Pipeline]] (?? - 600-1000)
 
