@@ -9,14 +9,14 @@
 - [[SAM - Segmentation|Segment Anything Model]] (?? - 600-1000)
 - [[OpenCV - Plate Detection|OpenCV]] (?? - 600-1000)
 - [[DPT - Monocular Depth| Dense Prediction Transformer]] (?? - 600-1000)
-- [[Dual Image Depth Estimation]] (?? - 600-1000)
+- [[Dual Image Depth Estimation]] (ht - 600-1000)
 
 ## HuskyEats API
 - [[High Level Design|HuskyEats High Level Design]] (am - 600-1000)
 - [[API Docs|HuskyEats API Documentation]] (am - ????)
 
 ## MenuMatch Pipeline
-- [[High Level Design|High Level Model Pipeline]] (?? - 600-1000)
+- [[High Level Design|High Level Model Pipeline]] (yl - 600-1000)
 - [[v0 - LLMs|LLM Pipeline]] (?? - 600-1000)
 - [[v1 - LLMs + Volume Estimation|Volume Estimation Pipeline]] (?? - 600-1000)
 
