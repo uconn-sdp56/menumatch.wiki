@@ -3,7 +3,7 @@ One of the core challenges in this MenuMatch project is the lack of training and
 
 ## 2. System Architecture
 
-At a high level, this application uses React and Typescript in the frontend hosted on GitHub pages, and utilizes a cloud native AWS serverless architecture in the backend, primarily using AWS Lambda, API Gateway, S3, and DynamoDB. The below sections will explain why and how we did that.
+At a high level, this application uses React and JavaScript in the frontend hosted on GitHub pages, and utilizes a cloud native AWS serverless architecture in the backend, primarily using AWS Lambda, API Gateway, S3, and DynamoDB. The below sections will explain why and how we did that.
 
 <p align="center">
   <img height="400" alt="image" src="https://github.com/user-attachments/assets/9fb1f065-1df2-4500-996c-2c959a30bb1e" />
@@ -106,3 +106,16 @@ Here are the Terraform files used in this repo:
 - [infra/example.tfvars](https://github.com/uconn-sdp56/menumatch-labeler/blob/main/infra/example.tfvars) - example configuration values for an environment
 
 ## 3. Frontend Workflow
+
+The most important part of this entire application is the benefit that it brings to our users (us). Not only does this app make managing and storing our dataset much simpler, it also makes data collection more controlled, consistent, and systematic. Ultimately, the development of this application is not worth the effort unless it saves our group a significant amount of time while trying to collect data.
+
+To start, the frontend for this application was made using React and JavaScript in the frontend, utilizing `react-router-dom` for page navigation. In order to connect with the backend, the developer must define an `API_BASE_URL` environment variable, which should match the API Gateway URL output by Terraform.
+
+### 3.1 Authentication Token (API Key)
+
+### 3.2 Upload Page
+
+### 3.3 Dataset Page
+
+### 3.4 Coverage Page
+
