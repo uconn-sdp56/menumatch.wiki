@@ -3,8 +3,7 @@
 - Testing New Models
 
 ## Research - Methodology
-- Basics (jk)
-- [[CLIP Scoring]] (jk)
+- [[CLIP Scoring]]
 - LLM Classification
 - LLM Portion Estimation
 - SAM - Segmentation
@@ -15,8 +14,8 @@
 - High Level Design (am)
 - API Docs (am)
 
-## MenuMatch API
-- High Level Design
+## MenuMatch Pipeline
+- High Level Design (jk)
 - v0 - LLMs
 - v1 - LLMs + Volume Estimation
 
