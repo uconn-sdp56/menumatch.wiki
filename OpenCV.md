@@ -70,3 +70,60 @@ if circles is not None:
 else:
     print("No plate like circle found.")
 ```
+
+At this point, we build the plate mask and the cropped ROI. This creates a black mask and draws a filled circle for the plate region. It uses the mask to extract a plate only image, and everything outside the plate is set to black. It also crops a square ROI around the plate, which is what would be fed into segmentation models and/or monocular depth pipelines. 
+
+```
+#initialize an empty mask (same height/width as image)
+plate_mask = np.zeros(gray.shape, dtype=np.uint8)
+
+if plate_center is not None:
+    #draws a filled circle on the mask at the detected plate location
+    cv2.circle(plate_mask, plate_center, plate_radius, 255, thickness=-1)
+
+    #creates an RGB version of the mask for visualization
+    mask_rgb = cv2.cvtColor(plate_mask, cv2.COLOR_GRAY2RGB)
+
+    #applies a mask to the original image (using bitwise AND)
+    plate_only = cv2.bitwise_and(img, mask_rgb)
+
+    #crop a bounding box around the plate to use as ROI
+    x, y = plate_center
+    r = plate_radius
+    x_min, x_max = max(x - r, 0), min(x + r, img.shape[1])
+    y_min, y_max = max(y - r, 0), min(y + r, img.shape[0])
+    plate_roi = img[y_min:y_max, x_min:x_max]
+else:
+    #if no plate is found
+    plate_only = img.copy()
+    plate_roi = img.copy()
+```
+
+This last section is just the visualization. It shows 3 images side by side, one being the resized original, the other one being the binary plate mask,  and the last one being the cropped plate ROI. It prints the plate area and radius in pixels which can then be mapped to cm when we calculate the actual plate dimensions. 
+
+```
+plt.figure(figsize=(12, 4))
+
+plt.subplot(1, 3, 1)
+plt.imshow(img)
+plt.title("Original (resized)")
+plt.axis("off")
+
+plt.subplot(1, 3, 2)
+plt.imshow(plate_mask, cmap="gray")
+plt.title("Detected Plate Mask")
+plt.axis("off")
+
+plt.subplot(1, 3, 3)
+plt.imshow(plate_roi)
+plt.title("Cropped Plate ROI")
+plt.axis("off")
+
+plt.tight_layout()
+plt.show()
+
+# If we want to know plate area in pixels (for scaling later):
+plate_area_pixels = np.sum(plate_mask > 0)
+print(f"Estimated plate area (pixels): {plate_area_pixels}")
+print(f"Detected plate radius (pixels): {plate_radius}")
+```
