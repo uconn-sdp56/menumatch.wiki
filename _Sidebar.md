@@ -6,6 +6,7 @@
 - [[LLM Classification]] (?? - 300-500)
 - [[LLM Portion Estimation]] (?? - 300-500)
 - [[SAM - Segmentation|Segment Anything Model]] (am - 600-1000)
+- [[Single-Image Geometric Estimation Model]] (ht)
 - [[OpenCV - Plate Detection|OpenCV]] (?? - 600-1000)
 - [[DPT - Monocular Depth| Dense Prediction Transformer]] (?? - 600-1000)
 - [[Dual Image Depth Estimation|Dual Image Depth Estimation]] (ht - 600-1000)
