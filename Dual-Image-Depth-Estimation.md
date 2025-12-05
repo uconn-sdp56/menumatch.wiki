@@ -1,28 +1,6 @@
 Last Updated: 12/5/25
 
-## High Level Approaches
-
-### Single Image Geometric Estimation
-
-**Idea:** Since all the plates are the same size at any given UConn dining hall, the plate can be used as a basic geometric circular figure to section off the food into categories and estimate portion sizing based on the basic top-down picture
-
-**This would ideally work by...**
-1. First assuming the plate as an ellipse with a calculated known diameter value
-2. Then using baseline technologies like SAM/Deeplab/U-Net which can segment the plate into different sections
-3. Computing the food area per section of the plate
-4. Using food thickness/densities to convert the area to volume and then to possibly grams
-
-**Pros:**
-- Relatively simple design that can build on existing basic technology
-- Would keep the minimal user effort design for simplicity as only a top-down image would be required
-- Would work great for keeping the app backend as fast as possible as geometry is a simple O(1) computation in most cases
-
-**Cons:**
-- Design does not truly capture depth, which will always lead to inaccuracies
-- Error can be huge for food that is piled on top of each other
-- Small food layout changes in similar food plates could lead to extreme ranges of outputs
-
----
+## High Level Approach
 
 ### Two-Image "Advanced Mode" Design using Stereo Math
 
