@@ -21,7 +21,7 @@ These endpoints will return menu items and their nutrition facts as well as upse
 |--------|------|--------------|-------------|
 | POST | `/menuitem` |  | Upsert menu items to database |
 | GET | `/menuitem` |  | List all menu items |
-| GET | `/menuitem/{id} |  | Fetch an item's nutrition facts |
+| GET | `/menuitem/{id}` |  | Fetch an item's nutrition facts |
 
 - ### nutrition
 This endpoint will upsert new nutrition facts
