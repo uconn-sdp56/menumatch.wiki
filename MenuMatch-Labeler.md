@@ -28,21 +28,21 @@ We use a **single DynamoDB table** with the following schema:
 
 * **Partition key**
 
-  * `objectKey` – S3 object key for the uploaded image
+  * `objectKey` - S3 object key for the uploaded image
 
 * **Attributes**
 
-  * `mealtime` – Meal type (e.g., `breakfast`, `lunch`, `dinner`)
-  * `mealDate` – Calendar date of the meal in `YYYY-MM-DD` format
-  * `dining_hall_id` – Identifier for the dining hall where the photo was taken
-  * `difficulty` – Difficulty level for the sample (used for labeling / model training)
-  * `items` – List of menu items on the plate, each with:
+  * `mealtime` - Meal type (e.g., `breakfast`, `lunch`, `dinner`)
+  * `mealDate` - Calendar date of the meal in `YYYY-MM-DD` format
+  * `dining_hall_id` - Identifier for the dining hall where the photo was taken
+  * `difficulty` - Difficulty level for the sample (used for labeling / model training)
+  * `items` - List of menu items on the plate, each with:
 
-    * `id` – Internal menu item identifier
-    * `name` – Human-readable menu item name
-    * `num_servings` – Number of servings of that item on the plate
-  * `createdAt` – ISO 8601 timestamp when the item was created
-  * `uploadedBy` – UConn NetID of the user who uploaded the sample
+    * `id` - Internal menu item identifier
+    * `name` - Human-readable menu item name
+    * `num_servings` - Number of servings of that item on the plate
+  * `createdAt` - ISO 8601 timestamp when the item was created
+  * `uploadedBy` - UConn NetID of the user who uploaded the sample
 
 Here is an example of an item in this table:
 ```json
