@@ -8,7 +8,7 @@
 - [[SAM - Segmentation|Segment Anything Model]] (am - 600-1000)
 - [[OpenCV - Plate Detection|OpenCV]] (?? - 600-1000)
 - [[DPT - Monocular Depth| Dense Prediction Transformer]] (?? - 600-1000)
-- [[Dual Image Depth Estimation]] (ht - 600-1000)
+- [[Dual Image Depth Estimation|Portion Size Estimation Solutions (HT)]] (ht - 600-1000)
 
 ## HuskyEats API
 - [[High Level Design|HuskyEats High Level Design]] (am - 600-1000 - WIP)
