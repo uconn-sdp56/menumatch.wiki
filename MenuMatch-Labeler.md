@@ -111,11 +111,37 @@ The most important part of this entire application is the benefit that it brings
 
 To start, the frontend for this application was made using React and JavaScript in the frontend, utilizing `react-router-dom` for page navigation. In order to connect with the backend, the developer must define an `API_BASE_URL` environment variable, which should match the API Gateway URL output by Terraform.
 
+This application is available on the web at https://uconn-sdp56.github.io/menumatch-labeler/
+
 ### 3.1 Authentication Token (API Key)
+
+When users first load into the website, they are prompted to input an API key. Without this API key, the app is not functional. We did this to make sure that only we had access to upload and download things from the API, while still have the application deployed live.
+
+<p align="center">
+<img height="600" alt="image" src="https://github.com/user-attachments/assets/9605e05b-5e6c-4480-862f-b3fb372f7b48" />
+</p>
 
 ### 3.2 Upload Page
 
+On the Upload page, users can start by uploading a 1024x1024 image of a sample plate of food from a UConn dining hall. Before submitting to the backend, the user inputs core metadata such as the dining hall, meal time, and date, as well as side pieces of metadata, like the relative "difficulty" of the plate and who took the sample. After this, the user inputs the classification and estimation labels based on the amount of food that they measured with a scale at the dining hall. Once complete, the photo along with the metadata is sent to the backend for validation, and then users can see the sample on the Dataset page.
+
+<p align="center">
+<img height="800" alt="image" src="https://github.com/user-attachments/assets/8e87ad56-2410-480a-bc0f-1f48abcf2e67" />
+</p>
+
 ### 3.3 Dataset Page
 
+The Dataset page shows all of the samples that we have already collected in a table. A user can click on a row in the table to see more detailed information, like the image itself and the labels.
+
+<p align="center">
+<img height="800" alt="image" src="https://github.com/user-attachments/assets/5b60303b-5e58-4cc0-a57d-b3cf2fffcf44" />
+</p>
+
 ### 3.4 Coverage Page
+
+The Coverage page is a tool for our team to search up what menu items have already been collected and what items have not been collected. There are over 2100 unique menu items at UConn, so it will certainly take a while for us to get a significant piece of the database covered. One cool feature on this page is the menu context filter, where you can essentially just use it to see where you can get certain foods for the day, especially ones we haven't covered yet.
+
+<p align="center">
+<img  height="800" alt="image" src="https://github.com/user-attachments/assets/3d49b7a5-e826-4c23-a695-0123cf1870ab" />
+</p>
 
