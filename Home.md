@@ -42,10 +42,12 @@ Because of this, the same picture could represent very different real-world amou
 
 **Constraints**
 - Low latency (ideally <15-20 seconds)
-- No special hardware beyond basic phone camera (some cameras do not have LiDAR sensors)
+- No special hardware beyond a basic phone camera (some cameras do not have LiDAR sensors)
 - Should be able to work in reasonably dark environments or even awkward phone camera angles
 
 ## Future Sections
 Future sections of this wiki will aim to dive deeper into:
 - Approaches to portion estimation (single photo, dual image, short video, depth API's)
-- Experiments
+- HuskyEats API
+- Further problem research
+- User experience
