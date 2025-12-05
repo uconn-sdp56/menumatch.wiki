@@ -16,7 +16,7 @@
 
 ## MenuMatch Pipeline
 - [[High Level Design|High Level Model Pipeline]] (yl - 600-1000)
-- [[Testing New Models]] (jk - 300 - WIP)
+- [[Testing New Models]] (jk - 500 - DONE)
 - [[v0 - LLMs|LLM Pipeline]] (?? - 600-1000)
 - [[v1 - LLMs + Volume Estimation|Volume Estimation Pipeline]] (?? - 600-1000)
 
