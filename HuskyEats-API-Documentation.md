@@ -29,6 +29,61 @@ This endpoint will upsert new nutrition facts
 |--------|------|--------------|-------------|
 | POST | `/nutrition` |  | Upsert nutrition facts to database |
 
+## Schemas
+The database stores its data using three different data models. The API uses these to represent information and also expects data to be in the form of these models.
+- ### DiningHall
+```
+id: integer
+name: string
+wdbreakfast: string
+wdlunch: string
+wddinner: string
+wesatbreakfast: string
+wesunbreakfast: string
+webrunch: string
+wedinner: string
+latenight: string
+haslatenight: boolean
+hasgrabngo: boolean
+```
+- ### MenuItem
+```
+id: integer
+name: string
+meal: string
+hallid: integer
+date: string date
+station: string
+```
+- ### Nutrition Facts
+```
+name: string
+vegan: boolean
+vegetarian: boolean
+glutenfriendly: boolean
+smartcheck: boolean
+lesssodium: boolean
+nogarliconion: boolean
+containsnuts: boolean
+servingsize: string
+calories: integer
+totalfat_g: any
+saturatedfat_g: any
+transfat_g: any
+cholesterol_mg: any
+sodium_mg: any
+calcium_mg: any
+iron_mg: any
+totalcarbohydrate_g: any
+dietaryfiber_g: any
+totalsugars_g: any
+addedsugars_g: any
+protein_g: any
+vitamind_mcg: any
+potassium_mg: any
+allergens: string
+```
+
 ## Example Usage
 
 - Get menu for a specific hall, meal time, and date  
