@@ -2,8 +2,6 @@ Last Updated: 12/5/25
 
 ## High Level Approaches
 
----
-
 ### Single Image Geometric Estimation
 
 **Idea:** Since all the plates are the same size at any given UConn dining hall, the plate can be used as a basic geometric circular figure to section off the food into categories and estimate portion sizing based on the basic top-down picture
