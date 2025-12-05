@@ -1,4 +1,9 @@
+Reference Notebook:
 https://github.com/uconn-sdp56/menumatch/blob/main/research/MenuMatch_testing.ipynb
+
+
+***
+
 
 Copy the long code block below to test any pipeline with the normal 4 inputs (image, dining_hall_id, mealtime, date) and list of outputs (items + num_servings per item).
 
