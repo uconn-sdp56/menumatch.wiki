@@ -4,7 +4,10 @@ The HuskyEats API is a backend service that provides an accessible interface for
 
 ## 2. System Architecture
 The system is implemented using Node.js with Express.js and stores all data in a SQLite database. We scrape all of the information using a Python script, that utilizes the BeautifulSoup library, which executes daily using GitHub Actions.  
-![HuskyEats API System Diagram](https://github.com/user-attachments/assets/c9bc4a42-be6a-48a5-ba0b-7b51d127625b)
+
+<p align="center">
+  <img alt="HuskyEats API System Diagram" src="https://github.com/user-attachments/assets/c9bc4a42-be6a-48a5-ba0b-7b51d127625b" />
+</p>
 
 ### 2.1 Backend Service Layer
 The backend is hosted using Node.js and Express.js with TypeScript. It exposes a set of RESTful JSON endpoints that act as the single entry point for all user interactions. Each route is defined through Express routers and mapped to corresponding controllers that coordinate database access, response formatting, and validation. TypeScript is used across the codebase to ensure clear development among the team by using static typing.  
