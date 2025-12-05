@@ -12,7 +12,7 @@
 - [[Dual Image Depth Estimation|Dual Image Depth Estimation]] (ht - 1100 - DONE)
 
 ## HuskyEats API
-- [[High Level Design|HuskyEats High Level Design]] (am - 600-1000 - WIP)
+- [[High Level Design|HuskyEats High Level Design]] (am - 1050 - DONE)
 - [[API Docs|HuskyEats API Documentation]] (am - ????)
 
 ## MenuMatch Pipeline
