@@ -1,5 +1,5 @@
 ## Getting Started
-- [[Home]]
+- [[Home]] (ht - 450 - DONE)
 
 ## Research - Methodology
 - [[CLIP Scoring]] (jk - 600-1000 - WIP)
