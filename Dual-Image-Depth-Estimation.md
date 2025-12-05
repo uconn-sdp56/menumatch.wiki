@@ -1,8 +1,8 @@
 Last Updated: 12/5/25
 
-### Two-Image "Advanced Mode" Design using Stereo Math
+## Two-Image "Advanced Mode" Design using Stereo Math
 
-## Idea: User would be asked to take two photos of their food plate from slightly different angles (ideally 30-60 degrees apart) and this would be used to calculate relative depth using stereo math
+### Idea: User would be asked to take two photos of their food plate from slightly different angles (ideally 30-60 degrees apart) and this would be used to calculate relative depth using stereo math
 
 **This would ideally work by...**
 1. User would select to use the advanced mode of the MenuMatch app
