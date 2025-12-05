@@ -378,3 +378,61 @@ def get_nutrition_for_id(menu_item_id):
 ```
 
 These functions help us interact with the MenuMatch Labeler and HuskyEats APIs. We use these endpoints to identify samples in the dataset, download the images for each sample, and download the metadata for each sample. We use the HuskyEats API to validate the portion estimation with the exact nutrition info from the UConn dining hall menus. This allows us to include metrics such as calories, protein, carbohydrates, and fat.
+
+### Iterating Through Samples
+```python3
+def iter_samples(limit: Optional[int] = None) -> Iterable[Sample]:
+    metadata_items = fetch_dataset_metadata()
+    if limit is not None:
+        metadata_items = metadata_items[:limit]
+
+    for meta in metadata_items:
+        object_key = meta["objectKey"]
+        bucket = meta.get("bucket")
+
+        img = load_image(object_key, bucket=bucket)
+
+        gt_items = [
+            GroundTruthItem(
+                id=str(item["menuItemId"]),
+                num_servings=float(item["servings"]),
+            )
+            for item in meta.get("items", [])
+        ]
+
+        yield Sample(
+            object_key=object_key,
+            image=img,
+            dining_hall_id=str(meta.get("diningHallId")),
+            meal_time=str(meta.get("mealtime")),
+            date=str(meta.get("mealDate")),
+            difficulty=meta.get("difficulty"),
+            ground_truth=gt_items,
+        )
+```
+This iterator function uses the helper API functions to retrieve samples from our MenuMatch Labeler and use them for validation and testing.
+
+## Metric Calulation
+The `compute_all_metrics()` function does exactly what it says, it computes all metrics. Here's a quick list that summarizes each metric and why its useful:
+### Classification Metrics
+- cls_precision - Among all predicted items, what fraction were acutally prseent in the ground truth sample? High precision = few false positives = few hallucinations
+- cls_recall - Among all true items on the plate, what fraction did the model successfully predict? How recall = few missed items
+- cls_f1 - Harmonic mean of precision and recall. Gives a single score that balances the two metrics.
+- cls_avg_jaccard - Measures set overlap between predicted and true items per plate
+- cls_exact_match - Fraction of the samples where the entrie set of predicted items IDs exactly matches the ground truth set. This metric is very strict: all items must be correct, no extras, no missed items.
+
+### Portion Estimation (Servings) Metrics
+- portion_mae_servings - Mean absolute error in servings across all items and samples. On average, how many servings off is the model per item (there can be multiple items per plate)
+- portion_rmse_servings - Root mean squared error in servings. Similar to MAE above but penalizes larger mistakes more heavily
+- portion_pmae_servings - Percent MAE
+
+### Macro Estimation Metrics
+These metrics help us get insights into where our models may be struggling in terms of specific food types. These metrics are computed per sample by summing macro total over items, then comparing predicted totals vs. ground truth totals. These are then averaged over the dataset.
+- macro_mae_kcal -  kcal MAE
+- macro_pmae_kcal - kcal PMAE
+- macro_mae_protein_g - protein MAE
+- macro_pmae_protein_g - protein PMAE
+- macro_mae_carb_g - carbohydrates MAE
+- macro_pmae_carb_g - carbohydrates PMAE
+- macro_mae_fat_g - fats MAE
+- macro_pmae_fat_g - fats PMAE
