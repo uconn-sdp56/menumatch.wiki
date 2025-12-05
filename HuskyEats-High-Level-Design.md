@@ -58,7 +58,7 @@ router.get("/dininghall/:id", async (req, res) => {
 
 export default router;
 ```
-The respective routers for dining hall, menu item, and nutritional data are then centralized in a single parent router before being passed into the main `server.ts` file in which the backend service is ran from. We will go in more detail on specific endpoints in the next page "API Docs".
+The respective routers for dining hall, menu item, and nutritional data are then centralized in a single parent router before being passed into the main `server.ts` file in which the backend service is ran from. We will go in more detail on specific endpoints in the next page [API Docs](https://github.com/uconn-sdp56/menumatch/wiki/HuskyEats-API-Documentation).
 
 ### 2.2 Database Layer
 The HuskyEats API utilizes a SQLite database which is a good fit for this project because it is simple to manage, file-based, and well suited for the read-heavy workload expected for our applications. The file-based nature of SQLite allows us to deploy the API and the database together without the overhead of running a separate database server.  
