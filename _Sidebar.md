@@ -9,7 +9,7 @@
 - [[Single-Image Geometric Estimation]] (ht - 300 - DONE)
 - [[OpenCV - Plate Detection|OpenCV]] (?? - 600-1000)
 - [[DPT - Monocular Depth| Dense Prediction Transformer]] (?? - 600-1000)
-- [[Dual Image Depth Estimation|Dual Image Depth Estimation]] (ht - 600-1000)
+- [[Dual Image Depth Estimation|Dual Image Depth Estimation]] (ht - 1100 - DONE)
 
 ## HuskyEats API
 - [[High Level Design|HuskyEats High Level Design]] (am - 600-1000 - WIP)
