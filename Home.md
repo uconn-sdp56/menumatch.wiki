@@ -50,4 +50,5 @@ Future sections of this wiki will aim to dive deeper into:
 - Approaches to portion estimation (single photo, dual image, short video, depth API's)
 - HuskyEats API
 - Further problem research
+- Full model pipeline
 - User experience
