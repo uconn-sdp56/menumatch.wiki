@@ -11,7 +11,7 @@ The system is implemented using Node.js with Express.js and stores all data in a
 
 ### 2.1 Backend Service Layer
 The backend is hosted using Node.js and Express.js with TypeScript. It exposes a set of RESTful JSON endpoints that act as the single entry point for all user interactions. Each route is defined through Express routers and mapped to corresponding controllers that coordinate database access, response formatting, and validation. TypeScript is used across the codebase to ensure clear development among the team by using static typing.  
-The following is the dining hall router - [dininghall.ts](https://github.com/manos-alex/husky-eats/blob/master/apps/backend/src/routes/dininghall.ts), which defines two endpoints:
+For example, the following is the dining hall router - [dininghall.ts](https://github.com/manos-alex/husky-eats/blob/master/apps/backend/src/routes/dininghall.ts), which defines two endpoints:
 - `GET /dininghall` : Retrieve all dining hall data.
 - `GET /dininghall:id` : Retrieve data for specific dining hall by id.
 ```typescript
