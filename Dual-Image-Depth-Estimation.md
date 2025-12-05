@@ -1,5 +1,3 @@
-# Portion Size Estimation Solutions
-
 Last Updated: 12/5/25
 
 ## High Level Approaches
