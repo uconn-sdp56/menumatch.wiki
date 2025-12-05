@@ -67,6 +67,84 @@ import numpy as np
 import matplotlib.pyplot as plt
 ```
 
+Loading two images of the same plate where left.jpg is the initial top down view and right.jpg will be the second view 30 degrees from the left.jpg view. These images are examples in place for now.
+
+```
+left_img_path = "left.jpg"
+right_img_path = "right.jpg"
+
+img_left_color  = cv2.imread(left_img_path)
+img_right_color = cv2.imread(right_img_path)
+
+if img_left_color is None or img_right_color is None:
+    raise FileNotFoundError("Could not load images, please check filenames or upload a different image.")
+
+#converting BGR (OpenCV default) to RGB so we can plot
+img_left  = cv2.cvtColor(img_left_color,  cv2.COLOR_BGR2RGB)
+img_right = cv2.cvtColor(img_right_color, cv2.COLOR_BGR2RGB)
+
+#plotting images below with max_width = 800
+max_width = 800
+scale = max_width / max(img_left.shape[1], img_right.shape[1])
+if scale < 1.0:
+    new_size = (int(img_left.shape[1]*scale), int(img_left.shape[0]*scale))
+    img_left  = cv2.resize(img_left,  new_size)
+    img_right = cv2.resize(img_right, new_size)
+
+plt.figure(figsize=(10,4))
+plt.subplot(1,2,1); plt.imshow(img_left);  plt.title("Left Image");  plt.axis("off")
+plt.subplot(1,2,2); plt.imshow(img_right); plt.title("Right Image"); plt.axis("off")
+plt.show()
+```
+
+Stereo matching will now compute a disparity map. For this,
+1. We will convert both images to greyscale
+2. Use OpenCV's StereoSGBM matcher to compute the disparity for each pixel
+3. Normalize the disparity for visualization
+
+This is a rough idea as of now, we can later perform stereo rectification and tune the parameters as needed.
+
+```
+#converting to grayscale
+gray_left  = cv2.cvtColor(img_left, cv2.COLOR_RGB2GRAY)
+gray_right = cv2.cvtColor(img_right, cv2.COLOR_RGB2GRAY)
+
+#creating a stereo matcher using a semi global block matching
+window_size = 5
+min_disp = 0
+num_disp = 16 * 8  #128 disparities for now
+
+stereo = cv2.StereoSGBM_create(
+    minDisparity=min_disp,
+    numDisparities=num_disp,
+    blockSize=window_size,
+    P1=8 * 3 * window_size ** 2,
+    P2=32 * 3 * window_size ** 2,
+    uniquenessRatio=10,
+    speckleWindowSize=100,
+    speckleRange=32,
+    disp12MaxDiff=1,
+    mode=cv2.STEREO_SGBM_MODE_SGBM_3WAY
+)
+
+disparity = stereo.compute(gray_left, gray_right).astype(np.float32) / 16.0
+```
+
+We can now visualize the disparity map. The brighter areas have a higher disparity as they are closer to the camera. The darker areas have a lower disparity as they are further from the camera. The plate will be treated as the base plane z=0 as mentioned and the disparity level will be combined with pixel area to estimate the volume.
+
+```
+#this will mask out invalid disparity values for visualization purposes
+disp_valid = disparity.copy()
+disp_valid[disp_valid <= min_disp] = np.nan
+
+plt.figure(figsize=(6,5))
+plt.imshow(disp_valid, cmap="plasma")
+plt.colorbar(label="Disparity (pixels)")
+plt.title("Disparity Map (Higher = Closer)")
+plt.axis("off")
+plt.show()
+```
+
 ### Current Model Testing Plan
 
 - Collect a dataset of plates from multiple UConn dining halls where the true weights of each food item on the plate are known by measuring on a scale
