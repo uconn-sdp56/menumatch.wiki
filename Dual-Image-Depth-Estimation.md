@@ -2,7 +2,7 @@ Last Updated: 12/5/25
 
 ## Two-Image "Advanced Mode" Design using Stereo Math
 
-### Idea:
+### Proposed Idea:
 User would be asked to take two photos of their food plate from slightly different angles (ideally 30-60 degrees apart) and this would be used to calculate relative depth using stereo math
 
 **This would ideally work by...**
@@ -19,23 +19,23 @@ User would be asked to take two photos of their food plate from slightly differe
 7. For each given food pixel, compute the height above the plate
 8. Use the found height map and the pixel area (precomputed from the plate scale) to estimate the volume per region of food (as segmented in step 3)
 
-**Pros:**
+### Pros:
 - Realistic height calculation allows for more accurate portion sizing estimations
 - Ceiling is how much extra detail the second image provides beyond the first image
 - User given option to spend more user time to lead to higher accuracy; user does not always have to agree
 
-**Cons:**
+### Cons:
 - More complex implementation needs geometric computation and stereo math as well as disparity tuning
-- Sensitive to user error in pictures captured, if the appropriate second angle is not taken correctly, could lead to huge inaccuracies
-- Disparity mapping takes additional time; makes app backend calculation slower
+- Sensitive to user error in pictures captured, as the appropriate second angle is not taken correctly, could lead to huge inaccuracies
+- Disparity mapping takes additional time and makes app backend calculation slower
 - Will take more user effort than a typical top-down approach
 
-**Reference Images for Proposed Solution:**
+### Reference Images for Proposed Solution:
 
 ![Stereo Math](https://pub.mdpi-res.com/sensors/sensors-22-09050/article_deploy/html/images/sensors-22-09050-g001-550.jpg?1669128869)
 ![Stereo Formulas](https://paulbourke.net/stereoscopy/stereorender/diagram.gif)
 
-**More Technical Steps:**
+### More Technical Steps:
 1. Use Hough circle or contour detection to find a large circular object (ie. the basic dining hall plate)
 2. Use a segmentation model to find out which regions are the food vs the plate
 3. Find corresponding points between the 2 images (stereo matching)
@@ -57,9 +57,17 @@ User would be asked to take two photos of their food plate from slightly differe
 - Apixel = Aplate,real / Aplate,pixel where Aplate,real = pi*Rreal^2 and Aplate,pixel = number of pixels in plate
 - Volume of food = sum of all (i, j) {(h(i,j) * Apixel)}
 
----
+### Rough Code Mapping:
+```
+#inital setup and library imports
+!pip install opencv-python-headless matplotlib --quiet
 
-## Current Model Testing Plan
+import cv2
+import numpy as np
+import matplotlib.pyplot as plt
+```
+
+### Current Model Testing Plan
 
 - Collect a dataset of plates from multiple UConn dining halls where the true weights of each food item on the plate are known by measuring on a scale
 - Also need to make sure to take pictures of the food plate altogether and possibly of each item individually (this needs to be done using a single image approach as well as the dual image approach to test multiple model solutions)
@@ -67,13 +75,13 @@ User would be asked to take two photos of their food plate from slightly differe
 - Metrics for capturing and testing error would be mean squared error or mean absolute percentage error
 - Another testing method would be user clarity on the use of the app and UI
 
-## Plans for the Future
+### Plans for the Future
 
 - Should we consider the 3D reconstruction model solution for the best possible accuracy results?
 - At what latency/computing time does accuracy return not become a factor
 - Can we create our own learning regression model at some point when enough images/datasets are captured?
 
-## References
+### References
 
 - https://www.cs.auckland.ac.nz/courses/compsci773s1t/lectures/773-GG/topCS773.htm
 - https://people.scs.carleton.ca/~c_shu/Courses/comp4900d/notes/simple-stereo.pdf
