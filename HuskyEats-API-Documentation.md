@@ -67,20 +67,20 @@ nogarliconion: boolean
 containsnuts: boolean
 servingsize: string
 calories: integer
-totalfat_g: any
-saturatedfat_g: any
-transfat_g: any
-cholesterol_mg: any
-sodium_mg: any
-calcium_mg: any
-iron_mg: any
-totalcarbohydrate_g: any
-dietaryfiber_g: any
-totalsugars_g: any
-addedsugars_g: any
-protein_g: any
-vitamind_mcg: any
-potassium_mg: any
+totalfat_g: integer
+saturatedfat_g: integer
+transfat_g: integer
+cholesterol_mg: integer
+sodium_mg: integer
+calcium_mg: integer
+iron_mg: integer
+totalcarbohydrate_g: integer
+dietaryfiber_g: integer
+totalsugars_g: integer
+addedsugars_g: integer
+protein_g: integer
+vitamind_mcg: integer
+potassium_mg: integer
 allergens: string
 ```
 
