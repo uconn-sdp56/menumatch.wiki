@@ -28,4 +28,4 @@
 - [[Meal Recommendations]] - (?? 200-400)
 
 ## Extras
-- [[MenuMatch Labeler]] (jk - 1700 - DONE)
+- [[MenuMatch Labeler]] (jk - 1500 - DONE)
