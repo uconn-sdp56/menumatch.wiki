@@ -13,7 +13,7 @@
 
 ## HuskyEats API
 - [[High Level Design|HuskyEats High Level Design]] (am - 1050 - DONE)
-- [[API Docs|HuskyEats API Documentation]] (am - ????)
+- [[API Docs|HuskyEats API Documentation]] (am - 250 - DONE)
 
 ## MenuMatch Pipeline
 - [[High Level Design|High Level Model Pipeline]] (yl - 600-1000)
