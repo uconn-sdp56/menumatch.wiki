@@ -1,15 +1,13 @@
 Welcome to the Menumatch wiki!
 
-MenuMatch is a senior design project focused on making nutrition tracking at UConn dining halls as simple as capturing a picture. 
-Our long-term vision is simple:
-
-> **Snap a picture of your UConn dining hall plate to see what you're eating and your portion sizes
+MenuMatch is a senior design project focused on making nutrition tracking at UConn dining halls as simple as taking a picture. 
+Our vision is simple: we want a fast, efficient, and cheap way to track your nutritional intake at UConn.
 
 This wiki documents our design, decisions, research, models, challenges, and solutions as we build our senior design project for the 2025-2026 year.
 
 ## Overview
 
-**As it stands, MenuMatch aims to estimate the portion sizes of a plate at any UConn dining hall using just the phone camera. The current pipeline is as follows:**
+**As it stands, the MenuMatch pipeline is as follows:**
 
 1. User opens the MenuMatch app and takes a photo of their plate
 2. MenuMatch logs the date/time, and the user can input the meal time and the UConn dining hall location
@@ -18,15 +16,17 @@ This wiki documents our design, decisions, research, models, challenges, and sol
 5. An LLM model is used to retrieve the final food identification
 6. Nutritional breakdown is displayed on the MenuMatch app
 
-This pipeline works great for identifying the food on the plate, but calculating the nutritional breakdown is still a challenge until the pipeline is able to identify portion size estimations. 
+This pipeline works great for identifying the food on the plate, but calculating the nutritional breakdown and portion size estimation is still a big challenge. 
 
-## Problem Statement
+## Problem Statement: Portion Size Estimation
 
 **Given the current app functionality, it is difficult to estimate portion sizing from a single top-down RGB image as...**
 - No depth information is given
 - No reference object to be used as a scale for the items on the plate
 - Lighting and camera angles may vary by image
 - One top down image does not provide 3D depth for sizing of each food item on the plate
+
+Because of this, the same picture could represent very different real-world amounts of food, even if the classification is fully correct.
 
 **In order to calculate the nutritional breakdown, we need an explicit solution to solve these problems and be able to...**
 - Provide the LLM with some depth information in order for it to better make a decision on portion sizing
@@ -44,3 +44,8 @@ This pipeline works great for identifying the food on the plate, but calculating
 - Low latency (ideally <15-20 seconds)
 - No special hardware beyond basic phone camera (some cameras do not have LiDAR sensors)
 - Should be able to work in reasonably dark environments or even awkward phone camera angles
+
+## Future Sections
+Future sections of this wiki will aim to dive deeper into:
+- Approaches to portion estimation (single photo, dual image, short video, depth API's)
+- Experiments
