@@ -16,7 +16,7 @@
 - [[API Docs|HuskyEats API Documentation]] (am - 250 - DONE)
 
 ## MenuMatch Pipeline
-- [[High Level Design|High Level Model Pipeline]] (yl - 600-1000)
+- [[High Level Design|High Level Model Pipeline]] (yl - 1000 - DONE)
 - [[Testing New Models]] (jk - 500 - DONE)
 - [[v0 - LLMs|LLM Pipeline]] (?? - 600-1000)
 - [[v1 - LLMs + Volume Estimation|Volume Estimation Pipeline]] (?? - 600-1000)
