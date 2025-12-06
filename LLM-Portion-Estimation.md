@@ -18,6 +18,8 @@ get_nutrition_info(item_id)
 
 This nutrition information may include serving size (e.g., "4 ounce", "1 burger", "10 PC"), macros, and other descriptive attributes necessary to interpret serving quantities. And by providing the LLM with these structured nutrition profiles, the model can reason about servings using standardized definitions.
 
+Also, in addition to providing structured metadata, the way we format this JSON payload also plays a crucial role in the model’s ability to perform reliable portion estimation. We are by presenting each item with fields such as serving_size, unit, and nutrition per serving, the prompt creates a controlled environment in which the LLM must ground its reasoning in concrete numerical values rather than relying solely on visual guesswork. This can reduces the likelihood of hallucinations and helps the LLM produce estimates that are at least internally consistent with the provided nutrition standards. The design of this metadata-enriched input was particularly important during early development because when model behavior was more unstable and required explicit constraints to guide its reasoning.
+
 The LLM receives a structured prompt that instructs it to:
 
 - Estimate the number of servings only for the items detected during classification  
