@@ -21,12 +21,15 @@
 - [[v0 - LLMs|LLM Pipeline]] (?? - 600-1000)
 - [[v1 - LLMs + Volume Estimation|Volume Estimation Pipeline]] (?? - 600-1000)
 
+<!--
 ## User Experience
 - [[MenuMatch]] - (?? - 400-600)
 - [[Meal Logging]] - (?? 200-400)
 - [[Dining Hall Menus]] - (?? 200-400)
 - [[Favoriting]] - (?? 200-400)
 - [[Meal Recommendations]] - (?? 200-400)
+
+-->
 
 ## Extras
 - [[MenuMatch Labeler]] (jk - 1500 - DONE)
