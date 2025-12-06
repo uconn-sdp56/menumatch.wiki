@@ -2,7 +2,7 @@
 - [[Home]] (ht - 450 - DONE)
 
 ## Research - Methodology
-- [[CLIP Scoring]] (jk - 600-1000 - WIP)
+- [[CLIP Scoring]] (jk - 400 - DONE)
 - [[LLM Classification]] (yl - 300-500)
 - [[LLM Portion Estimation]] (?? - 300-500)
 - [[SAM - Segmentation|Segment Anything Model]] (am - 600-1000)
