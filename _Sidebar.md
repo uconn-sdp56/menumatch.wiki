@@ -4,7 +4,7 @@
 ## Research - Methodology
 - [[CLIP Scoring]] (jk - 400 - DONE)
 - [[LLM Classification]] (yl - 550 - DONE)
-- [[LLM Portion Estimation]] (yl - 300-500)
+- [[LLM Portion Estimation]] (yl - 500 - DONE)
 - [[SAM - Segmentation|Segment Anything Model]] (am - 850 - DONE)
 - [[Single-Image Geometric Estimation]] (ht - 300 - DONE)
 - [[OpenCV - Plate Detection|OpenCV]] (ht - 800 - DONE)
