@@ -2,7 +2,7 @@
 https://github.com/uconn-sdp56/menumatch/blob/main/research/MenuMatch_v0.ipynb
 ---
 
-# 1. V0 LLM Pipeline
+# 1. Overview
 The V0 pipeline is our first full attempt at using only LLMs，that work with minimal computer vision support to perform complete food recognition and portion estimation. In this stage, CLIP was used only to rank candidate menu items, while the actual decisions were made by two lightweight LLM modules:
 
 1. **LLM Item Classification** – identifies which foods are present  
