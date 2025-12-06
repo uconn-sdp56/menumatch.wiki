@@ -1,7 +1,7 @@
 ## Introduction
 CLIP (Contrastive Language-Image Pretraining) is an open-source computer vision released by OpenAI in Janurary 2021. It is used to measure how well an image matches a text description, essentially outputting a similarity score between text and image embeddings.
 
-Naturally, for our use case, CLIP was one of the first things we thought of. Our main input is an image, and using our HuskyEats API, we are able to get menus to classify from that only contain 20-50 items. Since our menu items are the names of foods (e.g. pasta, chicken breast, hamburger), it will be useful to create different text variants of each menu item (e.g. "a plate of ___" or "___ on a plate"). Then, we would score these variants' text embeddings to the image embedding, and the highest scores would indicate (hopefully) what is likely on the plate.
+Naturally, for our use case, CLIP was one of the first things we thought of. Our main input is an image, and using our HuskyEats API, we are able to get menus to classify from that only contain 20-50 items. Since our menu items are the names of foods (e.g. pasta, chicken breast, hamburger), it will be useful to create different text variants of each menu item (e.g. "a plate of \_\_\_" or "\_\_\_ on a plate"). Then, we would score these variants' text embeddings to the image embedding, and the highest scores would indicate (hopefully) what is likely on the plate.
 
 ## Code
 https://github.com/uconn-sdp56/menumatch/blob/main/research/CLIP_scoring.ipynb
