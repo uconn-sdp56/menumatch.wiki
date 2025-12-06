@@ -3,7 +3,7 @@
 
 ## Research - Methodology
 - [[CLIP Scoring]] (jk - 400 - DONE)
-- [[LLM Classification]] (yl - 5500 - DONE)
+- [[LLM Classification]] (yl - 550 - DONE)
 - [[LLM Portion Estimation]] (yl - 300-500)
 - [[SAM - Segmentation|Segment Anything Model]] (am - 850 - DONE)
 - [[Single-Image Geometric Estimation]] (ht - 300 - DONE)
