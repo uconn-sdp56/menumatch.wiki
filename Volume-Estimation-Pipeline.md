@@ -26,3 +26,6 @@ Because of this, the same picture could represent very different real-world amou
 - Low latency (ideally <15-20 seconds)
 - No special hardware beyond a basic phone camera (some cameras do not have LiDAR sensors)
 - Should be able to work in reasonably dark environments or even awkward phone camera angles
+
+## Current Pipeline
+As the pipeline stands right now, we plan to use OpenCV to detect the plate first in order to first identify where the plate is even located in the image. This is roughly done by using HoughCircles and choosing the biggest circle found. We then plan to segment the plate using Mark R-CNN or SAM, both of which are segmentation models. This will allow the plate to be sectioned off into segments, where each segment represents a different category of food. We will lastly then calculate the volume of each food segment on the plate, which later gets converted into the weight using known density values. This is the initial pipeline, and we are aware of possible changes that might need to be made as the project progresses.  
