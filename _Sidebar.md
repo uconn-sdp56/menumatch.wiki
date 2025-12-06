@@ -5,7 +5,7 @@
 - [[CLIP Scoring]] (jk - 400 - DONE)
 - [[LLM Classification]] (yl - 300-500)
 - [[LLM Portion Estimation]] (?? - 300-500)
-- [[SAM - Segmentation|Segment Anything Model]] (am - 600-1000)
+- [[SAM - Segmentation|Segment Anything Model]] (am - 850 - DONE)
 - [[Single-Image Geometric Estimation]] (ht - 300 - DONE)
 - [[OpenCV - Plate Detection|OpenCV]] (ht - 800 - DONE)
 - [[Dual Image Depth Estimation|Dual Image Depth Estimation]] (ht - 1100 - DONE)
